@@ -1,5 +1,6 @@
 import { ArrowRight, ArrowUpRight, BookOpen, Download } from 'lucide-react';
 import { useState } from 'react';
+import heroStudioImage from '../assets/images/hero_multimedia_studio_1797238368202.jpg';
 import { COURSE_LESSONS, COURSE_SUMMARY } from '../data/courseData';
 import { EBOOK_CHAPTERS, EBOOK_SUMMARY } from '../data/ebookData';
 import { WORKBOOK_MODULES, WORKBOOK_SUMMARY } from '../data/workbookData';
@@ -206,7 +207,7 @@ export default function CatalogView({
           <div className="lg:col-span-6">
             <div className="relative h-full min-h-[300px] sm:min-h-[400px] rounded-sm overflow-hidden bg-[#EBE7DF] border border-stone-200/80">
               <img
-                src="/src/assets/images/hero_multimedia_studio_1797238368202.jpg"
+                src={heroStudioImage}
                 alt="Cinema camera with 50mm lens, figure proportion sketchbook, pencil, and studio headphones on pale limestone and oak"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"

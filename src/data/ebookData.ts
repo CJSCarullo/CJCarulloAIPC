@@ -1,3 +1,4 @@
+import coverEbook from '../assets/images/cover_ebook_quiet_os_1797233781789.jpg';
 import type { EbookChapter, ProductSummary } from '../types/products';
 
 export const EBOOK_SUMMARY: ProductSummary = {
@@ -8,7 +9,7 @@ export const EBOOK_SUMMARY: ProductSummary = {
   subtitle: 'Calm Craft Across Camera, Photography, Drawing & Animation',
   description:
     'A five-chapter practitioner’s guide to building steady visual discipline across observational drawing, lens optics, frame-by-frame animation, and sound.',
-  coverImage: '/src/assets/images/cover_ebook_quiet_os_1797233781789.jpg',
+  coverImage: coverEbook,
   coverAlt:
     'Deep lapis linen-bound hardcover edition of The Quiet Operating System on a pale limestone pedestal',
   metaLine: 'Digital eBook · 5 Chapters · 40 min read',

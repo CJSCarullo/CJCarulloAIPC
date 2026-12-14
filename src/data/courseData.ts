@@ -1,3 +1,4 @@
+import coverCourse from '../assets/images/cover_multimedia_course_1797238371196.jpg';
 import type { CourseLesson, ProductSummary } from '../types/products';
 
 export const COURSE_SUMMARY: ProductSummary = {
@@ -8,7 +9,7 @@ export const COURSE_SUMMARY: ProductSummary = {
   subtitle: 'Drawing, Photography, Camera Optics, Animation & Sound',
   description:
     'An eight-lesson studio curriculum putting Edition 01 and Edition 02 into practice with interactive exposure, value, animation timing, safe-zone, and loudness labs.',
-  coverImage: '/src/assets/images/cover_multimedia_course_1797238371196.jpg',
+  coverImage: coverCourse,
   coverAlt:
     'Matte charcoal archival slipcase box set beside 35mm film contact sheets, animation frame exposure charts, and grayscale value strips on stone',
   metaLine: 'Self-Paced Course · 4 Modules · 8 Lessons',

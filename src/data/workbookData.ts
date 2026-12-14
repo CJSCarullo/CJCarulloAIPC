@@ -1,3 +1,4 @@
+import coverWorkbook from '../assets/images/cover_multimedia_workbook_1797238368446.jpg';
 import type { ProductSummary, WorkbookModule, WorkbookState } from '../types/products';
 
 export const WORKBOOK_SUMMARY: ProductSummary = {
@@ -8,7 +9,7 @@ export const WORKBOOK_SUMMARY: ProductSummary = {
   subtitle: 'Planning Camera, Photography, Drawing & Animation Commissions',
   description:
     'An interactive four-module workbook turning Edition 01 into real creative briefs, shoot & animation budgets, optical/LUFS spec sheets, and 90-day milestones.',
-  coverImage: '/src/assets/images/cover_multimedia_workbook_1797238368446.jpg',
+  coverImage: coverWorkbook,
   coverAlt:
     'Open lay-flat cotton-paper storyboard workbook with hand-drawn frames, charcoal pencils, and kneaded eraser on pale limestone',
   metaLine: 'Interactive Workbook · 4 Modules · Auto-Saved',
