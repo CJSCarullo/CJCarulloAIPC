@@ -1,0 +1,6 @@
+{
+  "name": "Monograph Press",
+  "description": "Three complete digital products: an editorial eBook, an interactive 90-day studio workbook, and a self-paced visual systems course.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
